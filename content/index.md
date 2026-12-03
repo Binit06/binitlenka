@@ -40,7 +40,7 @@ Engineering write-ups on systems I've built from scratch:
 * **CitiBank India** — Technology Analyst Intern *(Jun 2026 – Jul 2026)*  
   Worked with the Citi Trade Team on resilient data ingestion; built the Banzai pipeline bridging trade records from Oracle Database into Kafka event streams.
 
-* **Cogniwide UK** — Software Engineer Intern *(Jun 2025 – Nov 2025)*  
+* **Cogniwide UK** — Lead Software Engineer *(Jun 2025 – Nov 2025)*  
   Engineered the agentic workflow execution engine for CogniAssist; built asynchronous graph processing and Redis task queues processing 1,000+ daily workflow runs, cutting load times by 40%.
 
 * **Predict Growth AI** — Freelance Developer *(May 2024 – Aug 2024)*  
