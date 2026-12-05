@@ -1,7 +1,7 @@
 ---
 title: From NixOS to Gentoo
 description: This is a full breakdown of my Linux journey, and now that I have decided to stop hopping, I thought of writing it all down.
-date: 2026-05-12
+date: 2026-12-06
 tags:
   - linux
   - gentoo
