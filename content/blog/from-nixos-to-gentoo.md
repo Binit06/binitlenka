@@ -109,7 +109,7 @@ I was reading about Nix on some forum and how it can be used to declaratively ma
 
 **I switched to NixOS**
 
-It took like a week or so before I understood how most things work. I started using flakes, set up home-manager for my [dotfiles](https://github.com/Binit06/nixos-config), and yeah, `nix develop is goated btw`, I still believe it's the best.
+It took like a week or so before I understood how most things work. I started using flakes, set up home-manager for my [dotfiles](https://github.com/Binit06/nixos_config), and yeah, `nix develop is goated btw`, I still believe it's the best.
 
 ### What drove me away from NixOS
 
